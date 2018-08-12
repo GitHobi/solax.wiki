@@ -3,7 +3,7 @@ The Solax real time data api
 <code>
 http://11.11.11.1/api/realTimeData.htm) 
 </code>
-provides a set of information, which is evaluated and accessible using the 74_SolaxDirect fhem module. 
+provides a set of information, which is evaluated and accessible using the 74_SolaxDirect fhem module. The module provides the following readings:
 
 | *data*  | *name* | *meaning* |
 | 0  | pv_pv1_current  | current of feed 1 of the PV |
